@@ -1,0 +1,17 @@
+# Dados locais nunca sobem
+*.csv
+*.xlsx
+*.pbix
+*.parquet
+dados/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
